@@ -1,6 +1,6 @@
 The easiest way to use Rubberduck is to [download the latest installer from our releases page][releases]. If you want to contribute to the project, however, you will need to take a few steps to ensure a successful build.
 
-If you don't have the full office suite, you may need to [download and install the Microsoft Office Primary Interop Assemblies(PIAs)](http://www.microsoft.com/en-us/download/details.aspx?id=3508).
+If you don't have the full office suite, you may need to [download and install the Microsoft Office Primary Interop Assemblies(PIAs)](https://www.microsoft.com/en-us/download/details.aspx?id=18346).
 
 Rubberduck is a COM Add-In, so it needs to be registered with the VBA Editor. There are several other components that need to be registered as well. All of the necessary registry keys are stored in one of two files in the root directory of the project. 
 
