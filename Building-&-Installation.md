@@ -2,13 +2,22 @@ The easiest way to use Rubberduck is to [download the latest installer from our 
 
 If you don't have the full office suite, you may need to [download and install the Microsoft Office Primary Interop Assemblies(PIAs)](https://www.microsoft.com/en-us/download/details.aspx?id=18346).
 
-Rubberduck is a COM Add-In, so it needs to be registered with the VBA Editor. There are several other components that need to be registered as well. All of the necessary registry keys are stored in one of two files in the root directory of the project. 
+Rubberduck is a COM Add-In, so it needs to be registered with the VBA Editor. 
 
-* For the 32 bit version of Office use the [Rubberduck_x86.reg][x86] file.
-* For the 64 bit version of Office use the [Rubberduck_x64.reg][x64] file.
+For 32-bit Office, you need to create this registry key:
 
-[x86]:https://github.com/retailcoder/Rubberduck/blob/master/Rubberduck_x86.reg
-[x64]:https://github.com/retailcoder/Rubberduck/blob/master/Rubberduck_x64.reg
+    HKCU/Software/Microsoft/VBA/VBE/6.0/Addins/Rubberduck.Extension
+
+For 64-bit Office, you need to create the same key, albeit under the `Addins64` key instead:
+
+    HKCU/Software/Microsoft/VBA/VBE/6.0/Addins64/Rubberduck.Extension
+
+Here are the values to create for that key:
+
+ - `Description` (string value): `Rubberduck VBE Add-in`
+ - `FriendlyName` (string value): `Rubberduck`
+ - `CommandLineSafe` (DWORD): `0`
+ - `LoadBehavior` (DWORD): `3`
 
 ---
 
@@ -25,4 +34,4 @@ In order to be configurable, you will also need to create a `Rubberduck` directo
 
 - Windows Vista, 7, or 8
 - .Net Framework 4.5
-- Microsoft Office
+- Microsoft Office 2007 or higher
