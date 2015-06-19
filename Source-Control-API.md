@@ -32,6 +32,8 @@
       * [Name][repo-name]
       * [LocalLocation][repo-locallocation]
       * [RemoteLocation][repo-remotelocation]
+  * [Branch][branch]
+  * [Credentials][creds]
   * [FileStatusEntry][filestat]
     - [Members][filestat-members]
       * [FilePath][filestat-filepath]
