@@ -40,19 +40,23 @@
   * [FileStatus][filestatus]
     - [Values][filestatus-values]
 
-#Overview
+#Overview v1.0
 
 The source control library not only gives you the ability to interact with Git repositories by cloning, branching, committing, pushing, etc., but also takes care of the ugly business of getting your code modules into and out of your VBA Project for you. The concept of this library is not to provide full source control functionality, but an easy way to expose your VBA Projects to basic source control functionality.
 
 *It is recommended that you not pass the Active [VBProject][vbproject] to the [SourceControlProvider][provider].* It becomes a race condition of sorts where you're actively modifying the very code that is currently executing. 
 
-**The API is a beta at this point and still subject to change.**
+##Old Versions
+
+Documentation for older versions of the library can be found below.
+
+ - [Beta (RD v1.22)](https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API/4e33e703c5f098012ad72bcdbc4191dad7e0aa4c)
 
 #Example Usage
 
-    Dim factory As New Rubberduck.SourceControlClassFactory
-    Dim repo As Rubberduck.IRepository
-    Dim git As ISourceControlProvider
+    Dim factory As New Rubberduck_SourceControl.SourceControlClassFactory
+    Dim repo As Rubberduck_SourceControl.IRepository
+    Dim git As Rubberduck_SourceControl.ISourceControlProvider
 
     Dim xl As New Excel.Application
     xl.Visible = true
@@ -60,9 +64,12 @@ The source control library not only gives you the ability to interact with Git r
 
     Set wb = xl.Workbooks.Open("C:\Path\to\workbook.xlsm")
     
+    Dim creds As Credentials
+    Set creds = factory.CreateCredentials("userName", "passWord")
+
     ' create class instances to work with
     Set repo = factory.CreateRepository(wb.VBProject.Name, "C:\Path\to\local\repository\SourceControlTest", "https://github.com/ckuhn203/SourceControlTest.git")
-    Set git = factory.CreateGitProvider(wb.VBProject, repo, "userName", "passWord")
+    Set git = factory.CreateGitProvider(wb.VBProject, repo, creds)
 
     ' Create new branch to modify.
     git.CreateBranch "NewBranchName"
@@ -107,27 +114,21 @@ A new GitProvider of type [`ISourceControlProvider`][provider].
 **Params:**
  - [`VBProject project`][vbproject]
  - [`[Optional] [IRepository] repository`][repo]
- - `[Optional] string userName`
- - `[Optional] string passWord`
-
-**Remarks:**
-If supplying a username and password, a [`IRepository`][repo] object must also be supplied. Failure to do so results in an `ArgumentNullException`. If supplied a username without a password, the username is ignored.
+ - [`[Optional] ICredential credentials`][creds]
 
 **Example:**
 
     Dim factory As New Rubberduck.SourceControlClassFactory
     Dim git as New ISourceControlProvider
 
-    ' these are valid
+    ' These are all valid ways to create a GitProvider.
     Set git = factory.CreateGitProvider(wb.VBProject)
     Set git = factory.CreateGitProvider(wb.VBProject, repo)
-    Set git = factory.CreateGitProvider(wb.VBProject, repo, "username", "password")
 
-    ' this will result in a runtime error
-    Set git = factory.CreateGitProvider(wb.Project, userName:="username", passWord:="password)
-   
-    ' this will work, but `userName` will be ignored
-    Set git = factory.CreateGitProvider(wb.Project, repo, "username")
+    Dim creds As Credentials
+    Set creds = factory.CreateCredentials("username", "password")
+
+    Set git = factory.CreateGitProvider(wb.VBProject, repo, creds)
 
 ---
 
@@ -175,13 +176,13 @@ The name of the current branch.
 
 ###Branches
 
-Collection of the names all local branches.
+Collection of all Local [Branch][branch]es.
 
 **Example:**
 
-    dim branch as variant
-    For Each branch In git.Branches
-        Debug.Print branch
+    dim br as Branch
+    For Each br In git.Branches
+        Debug.Print br.Name
     Next
 
 ---
@@ -236,7 +237,7 @@ Creates a new [`IRepository`[repo] and sets the [`CurrentRepository`][provider-c
  - `string directory`: File path where the repository will be initialized.
 
 **Remarks:**
- - Copies all of the code from the [`VBProject`][vbproject] into the destination directory and then initializes a new non-bare repository.
+ - Copies all of the code from the [`VBProject`][vbproject] into the destination directory and then initializes a new non-bare repository. Also creates a master branch and performs an initial commit, adding all of the files from the [`VBProject`][vbproject].
 
 **Example:**
 
@@ -485,6 +486,34 @@ File path or Url of the remote repository.
 - `"\\server\share\path\to\remote\repository\`"
 
 ---
+
+#Branch
+
+Represents a git branch object.
+
+##Members
+
+###Name
+
+`String` name of the branch. **Default Property.**
+
+###IsRemote
+
+`Boolean`. Returns `False` if the branch is local, true if the branch belongs to a remote.
+
+---
+
+#Credentials
+
+Username and Password Credentials.
+
+##Members
+
+###Username
+
+###Password
+
+---
 #FileStatusEntry
 
 Represents the status of a given file in a repository.
@@ -643,6 +672,9 @@ This enumeration is from the [Lib2GitSharp][lib2gitsharp-filestatus] project and
 [repo-name]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#name
 [repo-locallocation]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#locallocation
 [repo-remotelocation]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#remotelocation
+
+[branch]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#branch
+[creds]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#credentials
 
 [filestat]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#filestatusentry
 [filestat-members]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#members-2
