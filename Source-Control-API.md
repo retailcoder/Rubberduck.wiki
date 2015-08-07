@@ -638,53 +638,53 @@ This enumeration is from the [Lib2GitSharp][lib2gitsharp-filestatus] project and
     <tr>
 </table>
 
-[overview]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#overview
-[example]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#example-usage
+[overview]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#overview
+[example]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#example-usage
 
-[factory]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#sourcecontrolclassfactory
-[factory-methods]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#methods
-[factory-creategitprovider]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#creategitprovider
-[factory-createRepository]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#createrepository
+[factory]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#sourcecontrolclassfactory
+[factory-methods]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#methods
+[factory-creategitprovider]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#creategitprovider
+[factory-createRepository]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#createrepository
 
-[provider]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#isourcecontrolprovider
-[provider-members]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#members
-[provider-currentrepository]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#currentrepository
-[provider-currentbranch]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#currentbranch
-[provider-branches]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#branches
-[provider-methods]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#methods-1
-[provider-clone]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#clone
-[provider-init]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#init
-[provider-initvbaproject]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#initvbaproject
-[provider-push]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#push
-[provider-fetch]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#fetch
-[provider-pull]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#pull
-[provider-commit]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#commit
-[provider-merge]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#merge
-[provider-checkout]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#checkout
-[provider-createbranch]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#createbranch
-[provider-undo]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#undo
-[provider-revert]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#revert
-[provider-addfile]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#addfile
-[provider-removefile]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#removefile
-[provider-status]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#status
-[provider-deletebranch]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#deletebranch
+[provider]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#isourcecontrolprovider
+[provider-members]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#members
+[provider-currentrepository]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#currentrepository
+[provider-currentbranch]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#currentbranch
+[provider-branches]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#branches
+[provider-methods]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#methods-1
+[provider-clone]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#clone
+[provider-init]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#init
+[provider-initvbaproject]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#initvbaproject
+[provider-push]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#push
+[provider-fetch]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#fetch
+[provider-pull]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#pull
+[provider-commit]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#commit
+[provider-merge]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#merge
+[provider-checkout]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#checkout
+[provider-createbranch]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#createbranch
+[provider-undo]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#undo
+[provider-revert]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#revert
+[provider-addfile]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#addfile
+[provider-removefile]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#removefile
+[provider-status]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#status
+[provider-deletebranch]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#deletebranch
 
-[repo]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#irepository
-[repo-members]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#members-1
-[repo-name]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#name
-[repo-locallocation]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#locallocation
-[repo-remotelocation]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#remotelocation
+[repo]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#irepository
+[repo-members]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#members-1
+[repo-name]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#name
+[repo-locallocation]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#locallocation
+[repo-remotelocation]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#remotelocation
 
-[branch]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#branch
-[creds]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#credentials
+[branch]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#branch
+[creds]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#credentials
 
-[filestat]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#filestatusentry
-[filestat-members]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#members-2
-[filestat-filepath]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#filepath
-[filestat-filestatus]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#filestatus
+[filestat]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#filestatusentry
+[filestat-members]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#members-2
+[filestat-filepath]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#filepath
+[filestat-filestatus]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#filestatus
 
-[filestatus]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#filestatus-1
-[filestatus-values]:https://github.com/retailcoder/Rubberduck/wiki/Source-Control-API#values
+[filestatus]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#filestatus-1
+[filestatus-values]:https://github.com/rubberduck-vba/Rubberduck/wiki/Source-Control-API#values
 
 [vbproject]:https://msdn.microsoft.com/en-us/library/office/gg264191.aspx
 [bitwise-and]:https://msdn.microsoft.com/en-us/library/office/gg251591.aspx

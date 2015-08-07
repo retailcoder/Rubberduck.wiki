@@ -8,7 +8,7 @@ This inspection finds procedure parameters that are passed by reference, but nev
 
 ###Example:
 
-Parameter `foo` is passed `ByRef`, but is never assigned to - passing it `ByVal` would be more appriopriate:
+Parameter `foo` is passed `ByRef`, but is never assigned to - passing it `ByVal` would be more appropriate:
 
     Public Sub DoSomething(ByRef foo As Integer)
         DoSomethingElse foo

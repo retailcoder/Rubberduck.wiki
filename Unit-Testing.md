@@ -22,7 +22,7 @@ Adding a *Test Module* ensures the active VBProject has a reference to the add-i
 
     '@TestModule
     Option Explicit
-    Private Assert As New RetailCoderVBE.AssertClass
+    Private Assert As New Rubberduck.AssertClass
 
 Adding a *Test Method* adds this template snippet at the end of the active test module:
 

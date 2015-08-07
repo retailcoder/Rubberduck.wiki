@@ -25,8 +25,8 @@ In order to be configurable, you will also need to create a `Rubberduck` directo
 
 `C:\Users\[username]\AppData\Roaming\Rubberduck\rubberduck.config`
 
-[res]:https://github.com/retailcoder/Rubberduck/tree/master/RetailCoder.VBE/Resources
-[releases]:https://github.com/retailcoder/Rubberduck/releases
+[res]:https://github.com/rubberduck-vba/Rubberduck/tree/master/RetailCoder.VBE/Resources
+[releases]:https://github.com/rubberduck-vba/Rubberduck/releases
 
 ---
 
