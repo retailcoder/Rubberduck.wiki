@@ -1,5 +1,4 @@
 - [**Home**](https://github.com/rubberduck-vba/Rubberduck/wiki#toc)
-- [**What's cooking?**](https://github.com/rubberduck-vba/Rubberduck/wiki#whats-cooking)
 
 - [**Features**](https://github.com/rubberduck-vba/Rubberduck/wiki/Features)
  * [Code Explorer](https://github.com/rubberduck-vba/Rubberduck/wiki/Code-Explorer)
