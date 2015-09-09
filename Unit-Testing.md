@@ -71,6 +71,8 @@ The number at the end of the generated method name depends on the number of test
 
 ## The Assert Class
 
+Note: equality checks are made per the equality rules of C#, which is more strict than VBA. Implicit type conversions are not allowed, and strings are case-sensitive; this is by design. A `PermissiveAssertClass` implementation is on the roadmap, to allow more VBA-like equality checks.
+
 <p>The AssertClass type exposes the following members.</p>
 <table id="memberList" class="members">
 	<tr>
@@ -107,12 +109,6 @@ The number at the end of the generated method name depends on the number of test
 			<div class="summary">
 				Verifies that two specified object variables refer to the same object. The assertion fails if they refer to different objects.
 			</div>
-		</td>
-	</tr>
-	<tr data="public;inherited;notNetfw;">
-		<td>Equals</td>
-		<td>
-			<div class="summary">Determines whether the specified Object is equal to the current Object</div>
 		</td>
 	</tr>
 	<tr data="public;declared;notNetfw;">
