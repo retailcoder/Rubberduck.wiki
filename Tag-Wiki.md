@@ -7,6 +7,7 @@
 
 ###Meta-Tags
 
+ - [`[up-for-grabs]`](https://github.com/rubberduck-vba/Rubberduck/labels/up-for-grabs) - Things we'll end up implementing ourselves if no one submits a PR for.
  - [`[bug]`](https://github.com/rubberduck-vba/Rubberduck/labels/bug) - We have no bugs. Use this tag to indicate you've found an *undocumented feature with side-effects*.
  - [`[critical]`](https://github.com/rubberduck-vba/Rubberduck/labels/critical) - no fix, no release. Simple as that.
  - [`[discussion]`](https://github.com/rubberduck-vba/Rubberduck/labels/discussion) - Use this tag when you need a rubberduck to talk to.
