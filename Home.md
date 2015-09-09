@@ -27,23 +27,3 @@ Where is this going to take us? No idea. But it's a fun ride. [Fork us!](https:/
 **Meta**
 
 - [**Tag Wiki**](https://github.com/rubberduck-vba/Rubberduck/wiki/Tag-Wiki): Everything you ever wanted to know about the tags/labels we use in this repository.
-
----
-
-###What's cooking?
-
-See our [Milestones](https://github.com/rubberduck-vba/Rubberduck/milestones) page for a quick progress report on the next release.
-
-If you think of a feature you'd like Rubberduck to have, but don't feel like implementing yourself, [suggest a feature request as an issue](https://github.com/rubberduck-vba/Rubberduck/issues/new) and we'll see what we can do; we want Rubberduck to be a great tool to use, so all feedback is welcome, too.
-
-**Version 1.3**
-
-Here's a few of the features we want to add in the next release:
-
- - [ ] [Integrated Source Control (GitHub)](https://github.com/rubberduck-vba/Rubberduck/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+1.3%22+label%3Asource-control-integration)
- - [ ] [More code inspections](https://github.com/rubberduck-vba/Rubberduck/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+1.3%22+label%3Acode-inspections)
- - [ ] [More refactorings](https://github.com/rubberduck-vba/Rubberduck/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+1.3%22+label%3Arefactorings)
- - [ ] [User Interface enhancements](https://github.com/rubberduck-vba/Rubberduck/issues?q=is%3Aopen+milestone%3A%22Version+1.3%22+label%3Auser-interface)
- - [ ] [COM API for VBA code to consume](https://github.com/rubberduck-vba/Rubberduck/issues?q=is%3Aopen+label%3Aapi+milestone%3A%22Version+1.3%22)
-
-See [release notes](https://github.com/rubberduck-vba/Rubberduck/releases) for changes between versions.
