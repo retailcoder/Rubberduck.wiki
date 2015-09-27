@@ -35,3 +35,40 @@ In order to be configurable, you will also need to create a `Rubberduck` directo
 - Windows Vista, 7, or 8
 - .Net Framework 4.5
 - Microsoft Office 2007 or higher
+
+---
+
+###Building the Parser
+
+When changes are made to the VBA.g4 grammar, the following steps should be taken:
+
+ - Save changes
+ - (turn off ReSharper solution-wide analysis)
+ - Delete the following generated files under Rubberduck.Parsing.Grammar:
+   - VBABaseListener.cs
+   - VBABaseVisitor.cs
+   - VBALexer.cs
+   - VBAListener.cs
+   - VBAParser.cs
+   - VBAVisitor.cs
+ - (toggle 'Show all files' in VS Solution Explorer)
+ - Delete the following generated files under Rubberduck.Parsing.obj if they exist:
+   - VBABaseListener.cs
+   - VBABaseVisitor.cs
+   - VBALexer.cs
+   - VBAListener.cs
+   - VBAParser.cs
+   - VBAVisitor.cs
+   - VBA.tokens
+   - VBALexer.tokens
+ - Set 'Build Action' of VBA.g4 grammar file to "Antlr4"
+ - Right-click the grammar file and select 'Run custom tool'
+ - Copy the following generated files from Rubberduck.Parsing.obj to Rubberduck.Parsing.Grammar:
+   - VBABaseListener.cs
+   - VBABaseVisitor.cs
+   - VBALexer.cs
+   - VBAListener.cs
+   - VBAParser.cs
+   - VBAVisitor.cs
+ - Set 'Build Action' of VBA.g4 grammar file to "None"
+ - (turn ReSharper solution-wide analysis back on)
