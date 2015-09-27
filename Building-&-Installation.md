@@ -42,6 +42,7 @@ In order to be configurable, you will also need to create a `Rubberduck` directo
 
 When changes are made to the VBA.g4 grammar, the following steps should be taken:
 
+ - Amend the "Change log" section (add a bullet to the "v1.4 Rubberduck" section)
  - Save changes
  - (turn off ReSharper solution-wide analysis)
  - Delete the following generated files under Rubberduck.Parsing.Grammar:
