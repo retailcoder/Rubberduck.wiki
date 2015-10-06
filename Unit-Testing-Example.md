@@ -9,10 +9,13 @@ Example:
 I use a function called Have() to determine if I have some data to work with.  It returns false for nulls, empty strings and zeros.   The code is below. 
 
 `
-Public Function Have(ByVal item As Variant) As Boolean
+    Public Function Have(ByVal item As Variant) As Boolean
+
      'Returns True if the tested variable is not null, not zero and not an empty string
      'Simplifies handling nulls and empty strings in validation code.  Opposite of 'No()'
+
     On Error GoTo procerr
+
     If IsNull(item) Then
         Have = False
     ElseIf Len(Trim(item)) = 0 Then  'Faster than Item <> ""
@@ -22,36 +25,39 @@ Public Function Have(ByVal item As Variant) As Boolean
     Else
         Have = True
     End If 
-exitproc:
-    Exit Function
-procerr:
-    'Errors sometimes occur if an unbound control is referenced
-    Have = False
-End Function
+
+    exitproc:
+        Exit Function
+
+    procerr:
+        'Errors sometimes occur if an unbound control is referenced
+        Have = False
+
+    End Function
 `  
 
 I put the following code into a Rubberduck test module to test if have() returns the correct response to a null.
 
 `
-'@TestMethod
-Public Sub **TestHave_Null**()
-    On Error GoTo TestFail
+    '@TestMethod
+    Public Sub **TestHave_Null**()
+        On Error GoTo TestFail
     
-    'Arrange:
-    Dim x As Variant
-    x = Null
+        'Arrange:
+        Dim x As Variant
+        x = Null
 
-    'Act:
-    x = Have(x)
+       'Act:
+       x = Have(x)
 
-    'Assert:
-    Assert.IsFalse (x)
+       'Assert:
+       Assert.IsFalse (x)
 
-TestExit:
-    Exit Sub
-TestFail:
-    Assert.Fail "Test raised an error: #" & Err.Number & " - " & Err.Description
-End Sub
+    TestExit:
+       Exit Sub
+    TestFail:
+        Assert.Fail "Test raised an error: #" & Err.Number & " - " & Err.Description
+    End Sub
 `
 
 Once this test has been created, open Test Explorer and refresh the test list so that new name for the test procedure (in bold above) is loaded into Test Explorer.  Then run all tests.  If the test succeeds, then it will get a green tick.
