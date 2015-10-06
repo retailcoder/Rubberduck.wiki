@@ -10,12 +10,9 @@ I use a function called Have() to determine if I have some data to work with.  I
 
 `
 Public Function Have(ByVal item As Variant) As Boolean
-
      'Returns True if the tested variable is not null, not zero and not an empty string
      'Simplifies handling nulls and empty strings in validation code.  Opposite of 'No()'
-
     On Error GoTo procerr
-    
     If IsNull(item) Then
         Have = False
     ElseIf Len(Trim(item)) = 0 Then  'Faster than Item <> ""
@@ -24,15 +21,12 @@ Public Function Have(ByVal item As Variant) As Boolean
         Have = False
     Else
         Have = True
-    End If
-    
+    End If 
 exitproc:
     Exit Function
-
 procerr:
     'Errors sometimes occur if an unbound control is referenced
     Have = False
-
 End Function
 `  
 
