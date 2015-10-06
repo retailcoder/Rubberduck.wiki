@@ -9,7 +9,8 @@ Example:
 I use a function called Have() to determine if I have some data to work with.  It returns false for nulls, empty strings and zeros.   The code is below. 
 
 `
-     Public Function Have(ByVal item As Variant) As Boolean
+
+      Public Function Have(ByVal item As Variant) As Boolean
 
      'Returns True if the tested variable is not null, not zero and not an empty string
      'Simplifies handling nulls and empty strings in validation code.  Opposite of 'No()'
@@ -39,7 +40,8 @@ I use a function called Have() to determine if I have some data to work with.  I
 I put the following code into a Rubberduck test module to test if have() returns the correct response to a null.
 
 `
-     '@TestMethod
+
+      '@TestMethod
      Public Sub **TestHave_Null**()
         On Error GoTo TestFail
     
