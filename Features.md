@@ -16,7 +16,7 @@ Rubberduck comes with default markers and priority levels, but that's 100% confi
 
 ### Test Explorer
 
-Fully integrated unit testing, with zero boiler plate code (a little comment doesn't really count, right?). Use late-binding to create a `Rubberduk.AssertClass` object, or let Rubberduck automatically add a reference to its type library, and start writing unit tests for your VBA code:
+Fully integrated unit testing, with zero boiler plate code (a little comment doesn't really count, right?). Use late-binding to create a `Rubberduck.AssertClass` object, or let Rubberduck automatically add a reference to its type library, and start writing unit tests for your VBA code:
 
     '@TestModule
     Private Assert As New Rubberduck.AssertClass
